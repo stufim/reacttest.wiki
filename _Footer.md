@@ -1,1 +1,1 @@
-Martin Stufi (c)
+(C) Martin Stufi
